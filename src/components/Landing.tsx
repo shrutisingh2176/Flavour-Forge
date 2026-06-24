@@ -1,12 +1,15 @@
 import Header from "./Header"
 import image from "../assets/food11.png"
 import imgbg from "../assets/white-texture-bg.jpeg"
-
+import Footer from "./Footer"
+import About from "./About"
 const Landing = () => {
+
   return (
     <div>
 
       <Header />
+
 
       <section className="flex items-center justify-between max-w-7xl mx-auto px-20 py-20">
 
@@ -48,6 +51,12 @@ const Landing = () => {
         
 
       </section>
+
+
+
+    <About />
+
+    <Footer />
 
     </div>
   )

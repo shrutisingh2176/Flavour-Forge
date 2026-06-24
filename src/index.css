@@ -28,3 +28,36 @@
 .slide-in-left {
   animation: slideInLeft 1s ease-out;
 }
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-200%) skewX(-25deg);
+  }
+
+  100% {
+    transform: translateX(300%) skewX(-25deg);
+  }
+}
+
+.shine {
+  width: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  filter: blur(10px);
+  animation: shine 2s linear infinite;
+}
+
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+
